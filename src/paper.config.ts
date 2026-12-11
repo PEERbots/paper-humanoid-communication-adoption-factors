@@ -20,21 +20,21 @@ export const PAPER_CONFIG = {
     },
     {
       name: "Ross Mead",
-      url: "https://semio.ai/",
+      url: "https://www.linkedin.com/in/rossmead",
       affiliationIndices: [2],
     },
     {
       name: "Saad Elbeleidy",
-      url: "https://peerbots.org/team",
+      url: "https://www.linkedin.com/in/saadelbeleidy",
       affiliationIndices: [3],
     },
   ] satisfies PaperAuthor[],
   affiliations: [
     {
-      name: "Northwestern University",
-      logoUrl: `${base}logos/northwestern-logo.svg`,
-      logoAlt: "Northwestern University logo",
-      url: "https://www.northwestern.edu/",
+      name: "University of Colorado Boulder",
+      logoUrl: `${base}logos/cu-boulder-logo.svg`,
+      logoAlt: "University of Colorado Boulder logo",
+      url: "https://www.colorado.edu/",
     },
     {
       name: "Semio",
@@ -120,6 +120,5 @@ export const PAPER_CONFIG = {
   numpages  = {15},
   doi       = {10.1145/3800645.3812900}
 }`,
-  footerNote:
-    "Peerbots Research · ACM DIS '26 · Built with @peerbots/core/papers",
+  footerNote: "© 2026 Peerbots Research · ACM DIS '26",
 };
